@@ -8,10 +8,11 @@
  * - Wired to window.GiftIntegrations (Google Drive + Supabase + local fallback)
  */
 (function () {
-  const STORAGE_KEY = "cosmic_birthday_gift_config_v3";
+  const STORAGE_KEY = "cosmic_birthday_gift_config_v4";
   const LEGACY_KEYS = [
     "cosmic_birthday_gift_config_v1",
-    "cosmic_birthday_gift_config_v2"
+    "cosmic_birthday_gift_config_v2",
+    "cosmic_birthday_gift_config_v3"
   ];
   const LOCAL_WISHES_FALLBACK_KEY = "cosmic_birthday_wishes_v1";
 
@@ -519,8 +520,13 @@
       });
       letterBody.appendChild(p);
     });
-    letterSignOffLabel.textContent = config.letterSignOffLabel || "Dengan penuh cinta,";
-    letterSignOffName.textContent = config.letterSignOffName || config.senderName || "Putra";
+    const signOffLabel =
+      typeof config.letterSignOffLabel === "string"
+        ? config.letterSignOffLabel
+        : "Dengan penuh cinta,";
+    letterSignOffLabel.textContent = signOffLabel;
+    letterSignOffLabel.classList.toggle("hidden", !signOffLabel.trim());
+    letterSignOffName.textContent = config.letterSignOffName || config.senderName || "-Putra";
 
     const wishTitleText = config.wishPromptTitle || "Make your wish here";
     wishPromptTitle.textContent = wishTitleText;

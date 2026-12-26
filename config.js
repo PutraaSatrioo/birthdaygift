@@ -19,22 +19,24 @@ window.DEFAULT_BIRTHDAY_CONFIG = {
   introTapHint: "TAP THE GIFT TO OPEN IT",
 
   // Kata-kata partikel yang muncul bergantian di atas pohon Natal 3D
-  particleWords: ["HAPPY", "BIRTHDAY", "AND", "MERRY", "CHRISTMAS", "MY LOVE"],
+  particleWords: ["HAPPY", "BIRTHDAY", "AND", "MERRY CHRISTMAS"],
 
   // Header permanen setelah animasi partikel selesai
   hubTitle: "Happy Birthday & Merry Christmas",
   hubSubtitle: "Untuk Nuel dari Putra",
 
   // Surat ulang tahun & Natal (tampil di modal amplop kaca buram)
-  letterGreeting: "Untuk Fredericha Imanuella (Nuel),",
+  letterGreeting: "Hai, Selamat ulang tahun ya",
   letterParagraphs: [
-    "Selamat ulang tahun dan selamat hari Natal, Nuel. Rasanya begitu indah mengetahui bahwa di penghujung tahun yang hangat ini, semesta kembali merayakan hari lahir seseorang yang kehadirannya begitu berarti di dalam hidupku.",
-    "Terima kasih sudah hadir dengan segala ketulusan, tawa kecil, dan caramu membuat hari-hari biasa terasa jauh lebih hidup. Di dekatmu, hal-hal paling sederhana pun selalu berubah menjadi kenangan yang ingin terus kusimpan rapat.",
-    "Di usia yang baru dan di bawah damai cahaya Natal ini, aku berdoa semoga langkahmu selalu dimudahkan, hatimu selalu dijaga dalam ketenangan, dan setiap mimpi baik yang kamu simpan diam-diam menemukan jalannya untuk terwujud satu per satu.",
-    "Tetaplah bersinar dengan caramu sendiri yang tak pernah tergantikan. Apa pun musim yang datang nanti, ketahuilah bahwa aku selalu bersyukur bisa berjalan di sisimu, merayakan setiap harimu, dan mencintaimu lebih hangat dari kemarin."
+    "Semoga di usia yang baru ini semakin dewasa dan semakin bijak",
+    "Jangan lupa, ambisi itu boleh dikejar, tapi melihat ke belakang itu juga penting",
+    "Semoga di tahun dan usia yang baru ini, Ica ku jadi semakin dekat dengan Tuhan dan semakin dekat dengan aku juga",
+    "Jangan lupa buat makan, biar enggak sakit sakitan terus",
+    "Semangat ya menempuh semester depan, meskipun lebih susah tapi kamu pasti bisa",
+    "Happy Birthday!!!"
   ],
-  letterSignOffLabel: "Dengan penuh cinta,",
-  letterSignOffName: "Putra",
+  letterSignOffLabel: "",
+  letterSignOffName: "-Putra",
 
   // Judul prompt harapan & kamera
   wishPromptTitle: "Make your wish here",
