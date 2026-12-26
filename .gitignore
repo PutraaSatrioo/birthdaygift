@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+*.secret
+*.key
+*.pem
+client_secret*.json
+token.json
+service-account*.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+
+# Dependencies & logs
+node_modules/
+__pycache__/
+*.log
