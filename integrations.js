@@ -609,11 +609,17 @@
         .map(function (row) {
           return normalizeWishRecord(row, "supabase");
         })
-        .filter(Boolean);
+        .filter(Boolean)
+        .sort(function (a, b) {
+          const ta = new Date(a.created_at).getTime() || 0;
+          const tb = new Date(b.created_at).getTime() || 0;
+          return tb - ta;
+        });
 
-      const merged = mergeWishes(remoteWishes, localWishes);
-      writeLocalWishes(merged);
-      return merged;
+      // Supabase is the authoritative source of truth across all devices
+      // so every device displays the exact same wishes and deletions sync automatically.
+      writeLocalWishes(remoteWishes);
+      return remoteWishes;
     } catch (_) {
       return mergeWishes([], localWishes);
     }
